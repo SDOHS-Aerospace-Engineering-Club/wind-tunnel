@@ -1,6 +1,6 @@
 # Wind Tunnel Research & Aerodynamic Analysis
 
-### [Club Name] | Academic Year 2026–2027
+### OC Aerospace Engineering | Academic Year 2026–2027
 
 <p align="center">   <strong>RESEARCH • EXPERIMENTATION • DATA • ANALYSIS</strong> </p>
 
